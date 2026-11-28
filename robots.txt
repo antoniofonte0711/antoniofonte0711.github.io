@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /FONTE/prove/
+Disallow: /FONTE/spot/
+Disallow: /FONTE/supabase/
+Disallow: /FONTE/api/
+
+Sitemap: https://antoniofonte0711.github.io/FONTE/sitemap.xml
